@@ -1,4 +1,3 @@
-===========================================
 Trabalho de Infraestrutura de Software
 Problema dos Barbeiros (Deadlocks e Monitores)
 ===========================================
